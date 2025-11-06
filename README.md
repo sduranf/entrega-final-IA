@@ -1,3 +1,10 @@
+# integrantes
+
+Sebastián Durán Fernández
+Juan Simón Ospina
+Pedro Saldarriaga
+
+
 # Cursia AI - Módulos 1, 2 & 3: OCR + LLM Multi-Proveedor
 
 Una aplicación web que combina Reconocimiento Óptico de Caracteres (OCR) con procesamiento de lenguaje natural usando múltiples proveedores de LLM.
@@ -69,11 +76,23 @@ HUGGINGFACE_API_KEY="tu_token_de_huggingface_aqui"
 
 ### 2. Ejecutar la Aplicación
 
+En entornos Unix/macOS o si prefieres ejecutar Streamlit directamente:
+
 ```bash
 streamlit run app.py
 ```
 
-La aplicación estará disponible en `http://localhost:8501`
+En Windows puedes usar el archivo por lotes `run_app.bat` que viene incluido. Esto es útil para ejecutar la aplicación desde el Explorador o PowerShell sin recordar la línea completa.
+
+En PowerShell (desde la carpeta del proyecto):
+
+```powershell
+.\run_app.bat
+# o, si prefieres ejecutar directamente:
+# streamlit run app.py
+```
+
+Después de ejecutar cualquiera de los comandos anteriores, la aplicación estará disponible en `http://localhost:8501` (o en el puerto que indique el script).
 
 ## 🎯 Uso de la Aplicación
 
