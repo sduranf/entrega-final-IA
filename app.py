@@ -1,4 +1,4 @@
-import streamlit as st
+﻿import streamlit as st
 import os
 from dotenv import load_dotenv
 from PIL import Image
@@ -117,7 +117,8 @@ def main():
         selected_provider = st.radio(
             "Elige el proveedor de LLM:",
             ["GROQ", "Hugging Face"],
-            help="Selecciona entre GROQ (rápido) o Hugging Face (múltiples modelos)"
+            help=("Selecciona entre opción A y opción B. "
+                  "Puedes cambiar la opción usando los controles.")
         )
         
         # Create columns for better layout
